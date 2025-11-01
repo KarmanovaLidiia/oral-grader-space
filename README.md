@@ -1,4 +1,3 @@
-# 🧠 Автооценка устных ответов (RFL • CatBoost + ruSBERT)
 ---
 title: Exam Evaluator (RFL)
 emoji: 🧠
@@ -10,8 +9,7 @@ pinned: false
 license: mit
 ---
 
-# Автооценка устных ответов (RFL • CatBoost + ruSBERT)
-
+# 🧠 Автооценка устных ответов (RFL • CatBoost + ruSBERT)
 
 ### 📌 Описание
 Проект предназначен для автоматической оценки устных ответов на экзаменах по русскому языку как иностранному (RFL).  
@@ -21,7 +19,7 @@ license: mit
 
 ### 🚀 Быстрый старт
 
-#### 1️⃣ Локальный запуск
+#### 🔹 Локальный запуск
 
 ```bash
 pip install -r requirements.txt
