@@ -1,29 +1,22 @@
-# IDE, виртуалки, кеши
-.vscode/
+# IDE / OS
 .idea/
-.venv/
+.vscode/
+.DS_Store
+
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+.env
 
-# HuggingFace cache, любые кеши/времянки
-hf_cache/
-data/cache/
-data/tmp/
-data/tmp_api/
-data/api_tmp/
+# Data / outputs / caches
+data/
+out/
+cache/
+*.csv
+*.xlsx
+*.xls
 
-# большие промежуточные csv, результаты
-data/processed/
-data/processed_new/
-data/tmp_input.csv
-data/tmp_output.csv
-
-# локальные отчёты и артефакты
-catboost_info/
-graphs/
-reports/
-
-# docker/local
-docker-compose.yml
-*.ps1
-*.sh
+# Training artifacts
+src/catboost_info/
