@@ -1,0 +1,27 @@
+# виртуальные окружения / IDE
+.venv/
+venv/
+.idea/
+.vscode/
+
+# кэш/сервисы
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+*.log
+
+# локальные данные/выводы
+data/
+out/
+*.csv
+*.xlsx
+*.tsv
+*.png
+*.pdf
+
+# большие/неиспользуемые модели
+models_all/
